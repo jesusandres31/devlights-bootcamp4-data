@@ -1,1 +1,1 @@
-clase de consultas
+clase de consultas y python pandas (TBD)
