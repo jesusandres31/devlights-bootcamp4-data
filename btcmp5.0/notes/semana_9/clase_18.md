@@ -207,6 +207,9 @@ python -m venv .venv
 
 # 3. Instalar las librerías
 pip install pandas matplotlib ipykernel
+
+# 4. Deactivate
+deactivate
 ```
 
 | Librería     | Para qué                                                   |

@@ -1,4 +1,6 @@
 pgdata/
 **/pgdata/
 metabase-data/
-**/metabase-data/
+**/metabase-data/.venv/
+.ipynb_checkpoints/
+__pycache__/
